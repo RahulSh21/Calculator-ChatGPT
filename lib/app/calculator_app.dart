@@ -1,4 +1,5 @@
 import 'package:calculator/app/router.dart';
+import 'package:calculator/features/calculator/presentation/calculator_controller.dart';
 import 'package:calculator/l10n/gen/app_localizations.dart';
 import 'package:cupertino_ui/cupertino_ui.dart'
     show GlobalCupertinoLocalizations;
@@ -23,12 +24,13 @@ class CalculatorApp extends ConsumerWidget {
         GlobalWidgetsLocalizations.delegate,
       ],
       supportedLocales: AppLocalizations.supportedLocales,
+      themeMode: ref.watch(calculatorProvider.select((view) => view.themeMode)),
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
+        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xff536447)),
       ),
       darkTheme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
-          seedColor: Colors.indigo,
+          seedColor: const Color(0xff536447),
           brightness: Brightness.dark,
         ),
       ),

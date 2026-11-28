@@ -1,6 +1,6 @@
 # Calculator
 
-Flutter app for Android 8.0+ and iOS 15+. M0 opens a localized calculator shell with system light and dark themes.
+Flutter app for Android 8.0+ and iOS 15+. The offline calculator includes basic and scientific keypads, history, and English and Hindi localization.
 
 ## Run locally
 
@@ -19,7 +19,13 @@ flutter run --flavor dev -t lib/main_dev.dart
 
 Each flavor uses the same launcher name and a separate application identity. The entrypoint must match the native flavor.
 
-The files in [env](env) are templates for three independent Supabase projects. After provisioning those projects, copy each example to its corresponding ignored `env/<flavor>.json` file. Pass it via `--dart-define-from-file=env/<flavor>.json` once the backend is integrated. The calculator shell runs offline without those values.
+The files in [env](env) are templates for three independent Supabase projects. After provisioning those projects, copy each example to its corresponding ignored `env/<flavor>.json` file. Pass it via `--dart-define-from-file=env/<flavor>.json` once the backend is integrated. The calculator runs offline without those values.
+
+## Use the calculator
+
+Use the function button to show the scientific keypad in portrait, or rotate to landscape. The scientific keypad includes degree and radian modes and a memory register. History keeps the latest 100 calculations on the device. Settings controls theme and digit grouping.
+
+The engine keeps decimal arithmetic, integer powers, and division exact using BigInt fractions. The display rounds repeating fractions, and trigonometric, logarithmic, and other non-rational calculations use floating-point approximation. Percent is a postfix operator that divides the preceding value by 100.
 
 ## Verify and build
 
