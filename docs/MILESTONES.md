@@ -19,17 +19,19 @@ Tick the checkboxes in this file as part of each PR so the repo always shows the
 
 ---
 
-## M0 — Project foundation ⬜
+## M0 — Project foundation 🟨
 **Branch:** `chore/m0-foundation` · **Tag:** `v0.0.1`
 
 - [ ] Git repo with `main` (releases) and `develop` (integration) branches, branch protection on both
-- [ ] Flutter project created, package id / bundle id fixed, home-screen name = **"Calculator"** on Android and iOS
-- [ ] Folder structure as per `docs/ARCHITECTURE.md` §5
-- [ ] Riverpod, go_router, lint rules (`very_good_analysis` or `flutter_lints` strict), formatter
-- [ ] GitHub Actions CI: analyze + test + build Android & iOS on every PR
+- [x] Flutter project created, package id / bundle id fixed, home-screen name = **"Calculator"** on Android and iOS
+- [x] Folder structure as per `docs/ARCHITECTURE.md` §5
+- [x] Riverpod, go_router, lint rules (`very_good_analysis` or `flutter_lints` strict), formatter
+- [x] GitHub Actions CI: analyze + test + build Android & iOS on every PR
 - [ ] Environments: `dev`, `staging`, `prod` (flavors / schemes, separate Supabase projects)
-- [ ] `docs/` committed: ARCHITECTURE.md, MILESTONES.md, PROMPT.md; plus README, SECURITY.md (stub), CHANGELOG.md
-- [ ] Conventional Commits + PR template + issue templates
+- [x] `docs/` committed: ARCHITECTURE.md, MILESTONES.md, PROMPT.md; plus README, SECURITY.md (stub), CHANGELOG.md
+- [x] Conventional Commits + PR template + issue templates
+
+Branch protection and Supabase project provisioning are pending. Native flavor templates are in `env/`.
 
 **Done when:** an empty app builds in CI for both platforms and installs as "Calculator".
 
