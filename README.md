@@ -4,7 +4,7 @@ Flutter app for Android 8.0+ and iOS 15+. The offline calculator includes basic 
 
 ## Run locally
 
-Install Flutter 3.50.1, Java 17 and the Android SDK. Use a full Xcode installation for iOS builds.
+Install Flutter 3.50.1, JDK 21 and the Android SDK. Use a full Xcode installation for iOS builds.
 
 ```sh
 flutter pub get
