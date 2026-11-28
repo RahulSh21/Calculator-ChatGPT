@@ -1,0 +1,447 @@
+{
+  "categories": [
+    {
+      "id": "length",
+      "units": [
+        {
+          "id": "m",
+          "scale": "1"
+        },
+        {
+          "id": "km",
+          "scale": "1000"
+        },
+        {
+          "id": "cm",
+          "scale": ".01"
+        },
+        {
+          "id": "mm",
+          "scale": ".001"
+        },
+        {
+          "id": "µm",
+          "scale": ".000001"
+        },
+        {
+          "id": "in",
+          "scale": ".0254"
+        },
+        {
+          "id": "ft",
+          "scale": ".3048"
+        },
+        {
+          "id": "yd",
+          "scale": ".9144"
+        },
+        {
+          "id": "mi",
+          "scale": "1609.344"
+        },
+        {
+          "id": "nmi",
+          "scale": "1852"
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "units": [
+        {
+          "id": "m²",
+          "scale": "1"
+        },
+        {
+          "id": "km²",
+          "scale": "1000000"
+        },
+        {
+          "id": "cm²",
+          "scale": ".0001"
+        },
+        {
+          "id": "ha",
+          "scale": "10000"
+        },
+        {
+          "id": "acre",
+          "scale": "4046.8564224"
+        },
+        {
+          "id": "ft²",
+          "scale": ".09290304"
+        },
+        {
+          "id": "in²",
+          "scale": ".00064516"
+        },
+        {
+          "id": "yd²",
+          "scale": ".83612736"
+        }
+      ]
+    },
+    {
+      "id": "volume",
+      "units": [
+        {
+          "id": "L",
+          "scale": "1"
+        },
+        {
+          "id": "mL",
+          "scale": ".001"
+        },
+        {
+          "id": "m³",
+          "scale": "1000"
+        },
+        {
+          "id": "US gal",
+          "scale": "3.785411784"
+        },
+        {
+          "id": "UK gal",
+          "scale": "4.54609"
+        },
+        {
+          "id": "US qt",
+          "scale": ".946352946"
+        },
+        {
+          "id": "US fl oz",
+          "scale": ".0295735295625"
+        },
+        {
+          "id": "UK fl oz",
+          "scale": ".0284130625"
+        },
+        {
+          "id": "US cup",
+          "scale": ".2365882365"
+        }
+      ]
+    },
+    {
+      "id": "weight",
+      "units": [
+        {
+          "id": "kg",
+          "scale": "1"
+        },
+        {
+          "id": "g",
+          "scale": ".001"
+        },
+        {
+          "id": "mg",
+          "scale": ".000001"
+        },
+        {
+          "id": "t",
+          "scale": "1000"
+        },
+        {
+          "id": "lb",
+          "scale": ".45359237"
+        },
+        {
+          "id": "oz",
+          "scale": ".028349523125"
+        },
+        {
+          "id": "st",
+          "scale": "6.35029318"
+        }
+      ]
+    },
+    {
+      "id": "temperature",
+      "units": [
+        {
+          "id": "°C",
+          "scale": "1"
+        },
+        {
+          "id": "°F",
+          "scale": "5/9",
+          "offset": "-160/9"
+        },
+        {
+          "id": "K",
+          "scale": "1",
+          "offset": "-273.15"
+        }
+      ]
+    },
+    {
+      "id": "speed",
+      "units": [
+        {
+          "id": "m/s",
+          "scale": "1"
+        },
+        {
+          "id": "km/h",
+          "scale": "5/18"
+        },
+        {
+          "id": "mph",
+          "scale": ".44704"
+        },
+        {
+          "id": "kn",
+          "scale": "463/900"
+        },
+        {
+          "id": "ft/s",
+          "scale": ".3048"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "units": [
+        {
+          "id": "s",
+          "scale": "1"
+        },
+        {
+          "id": "ms",
+          "scale": ".001"
+        },
+        {
+          "id": "min",
+          "scale": "60"
+        },
+        {
+          "id": "h",
+          "scale": "3600"
+        },
+        {
+          "id": "d",
+          "scale": "86400"
+        },
+        {
+          "id": "wk",
+          "scale": "604800"
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "units": [
+        {
+          "id": "B",
+          "scale": "1"
+        },
+        {
+          "id": "bit",
+          "scale": "1/8"
+        },
+        {
+          "id": "kB",
+          "scale": "1000"
+        },
+        {
+          "id": "MB",
+          "scale": "1000000"
+        },
+        {
+          "id": "GB",
+          "scale": "1000000000"
+        },
+        {
+          "id": "TB",
+          "scale": "1000000000000"
+        },
+        {
+          "id": "KiB",
+          "scale": "1024"
+        },
+        {
+          "id": "MiB",
+          "scale": "1048576"
+        },
+        {
+          "id": "GiB",
+          "scale": "1073741824"
+        },
+        {
+          "id": "TiB",
+          "scale": "1099511627776"
+        }
+      ]
+    },
+    {
+      "id": "pressure",
+      "units": [
+        {
+          "id": "Pa",
+          "scale": "1"
+        },
+        {
+          "id": "hPa",
+          "scale": "100"
+        },
+        {
+          "id": "kPa",
+          "scale": "1000"
+        },
+        {
+          "id": "MPa",
+          "scale": "1000000"
+        },
+        {
+          "id": "bar",
+          "scale": "100000"
+        },
+        {
+          "id": "atm",
+          "scale": "101325"
+        },
+        {
+          "id": "Torr",
+          "scale": "101325/760"
+        },
+        {
+          "id": "psi",
+          "scale": "8896443230521/1290320000"
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "units": [
+        {
+          "id": "J",
+          "scale": "1"
+        },
+        {
+          "id": "kJ",
+          "scale": "1000"
+        },
+        {
+          "id": "cal",
+          "scale": "4.184"
+        },
+        {
+          "id": "kcal",
+          "scale": "4184"
+        },
+        {
+          "id": "Wh",
+          "scale": "3600"
+        },
+        {
+          "id": "kWh",
+          "scale": "3600000"
+        },
+        {
+          "id": "eV",
+          "scale": ".0000000000000000001602176634"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "units": [
+        {
+          "id": "W",
+          "scale": "1"
+        },
+        {
+          "id": "kW",
+          "scale": "1000"
+        },
+        {
+          "id": "MW",
+          "scale": "1000000"
+        },
+        {
+          "id": "hp",
+          "scale": "745.69987158227022"
+        },
+        {
+          "id": "PS",
+          "scale": "735.49875"
+        }
+      ]
+    },
+    {
+      "id": "fuelEconomy",
+      "units": [
+        {
+          "id": "L/100 km",
+          "scale": "1"
+        },
+        {
+          "id": "km/L",
+          "scale": "100",
+          "reciprocal": true
+        },
+        {
+          "id": "mpg (US)",
+          "scale": "112903/480",
+          "reciprocal": true
+        },
+        {
+          "id": "mpg (UK)",
+          "scale": "56826125/201168",
+          "reciprocal": true
+        }
+      ]
+    },
+    {
+      "id": "angle",
+      "units": [
+        {
+          "id": "°",
+          "scale": "1"
+        },
+        {
+          "id": "rad",
+          "scale": "180/3.1415926535897932384626433832795028841971"
+        },
+        {
+          "id": "grad",
+          "scale": ".9"
+        },
+        {
+          "id": "turn",
+          "scale": "360"
+        }
+      ]
+    }
+  ],
+  "currencies": [
+    "INR",
+    "USD",
+    "EUR",
+    "GBP",
+    "JPY",
+    "AUD",
+    "CAD",
+    "CHF",
+    "CNY",
+    "HKD",
+    "NZD",
+    "AED",
+    "SAR",
+    "SGD",
+    "THB",
+    "ZAR",
+    "BRL",
+    "KRW",
+    "MXN",
+    "SEK",
+    "NOK",
+    "DKK",
+    "IDR",
+    "MYR",
+    "PHP",
+    "PLN",
+    "TRY"
+  ]
+}

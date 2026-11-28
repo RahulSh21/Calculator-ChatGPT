@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Add a JSON-driven converter with 13 offline unit categories, live results, and saved favourites.
+- Add Frankfurter currency reference rates with per-pair offline cache and rate dates.
+- Remove the original build prompt from the docs folder.
+
 - Add basic and scientific keypads, a live preview, exact decimal arithmetic, and degree and radian modes.
 - Add local history, clipboard actions, haptics, memory, digit grouping, and theme settings.
 - Add inactive keypad hooks for future vault entry.
