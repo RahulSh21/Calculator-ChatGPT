@@ -19,35 +19,37 @@ Tick the checkboxes in this file as part of each PR so the repo always shows the
 
 ---
 
-## M0 — Project foundation ⬜
+## M0 — Project foundation 🟨
 **Branch:** `chore/m0-foundation` · **Tag:** `v0.0.1`
 
 - [ ] Git repo with `main` (releases) and `develop` (integration) branches, branch protection on both
-- [ ] Flutter project created, package id / bundle id fixed, home-screen name = **"Calculator"** on Android and iOS
-- [ ] Folder structure as per `docs/ARCHITECTURE.md` §5
-- [ ] Riverpod, go_router, lint rules (`very_good_analysis` or `flutter_lints` strict), formatter
-- [ ] GitHub Actions CI: analyze + test + build Android & iOS on every PR
+- [x] Flutter project created, package id / bundle id fixed, home-screen name = **"Calculator"** on Android and iOS
+- [x] Folder structure as per `docs/ARCHITECTURE.md` §5
+- [x] Riverpod, go_router, lint rules (`very_good_analysis` or `flutter_lints` strict), formatter
+- [x] GitHub Actions CI: analyze + test + build Android & iOS on every PR
 - [ ] Environments: `dev`, `staging`, `prod` (flavors / schemes, separate Supabase projects)
-- [ ] `docs/` committed: ARCHITECTURE.md, MILESTONES.md, PROMPT.md; plus README, SECURITY.md (stub), CHANGELOG.md
-- [ ] Conventional Commits + PR template + issue templates
+- [x] `docs/` committed: ARCHITECTURE.md, MILESTONES.md, PROMPT.md; plus README, SECURITY.md (stub), CHANGELOG.md
+- [x] Conventional Commits + PR template + issue templates
+
+Branch protection and Supabase project provisioning are pending. Native flavor templates are in `env/`.
 
 **Done when:** an empty app builds in CI for both platforms and installs as "Calculator".
 
 ---
 
-## M1 — Basic & scientific calculator ⬜
+## M1 — Basic & scientific calculator ✅
 **Branch:** `feat/m1-calculator` · **Tag:** `v0.0.2`
 
-- [ ] Expression parser (tokenizer → shunting-yard / Pratt parser), no `eval`
-- [ ] Arbitrary-precision decimal engine (0.1 + 0.2 = 0.3)
-- [ ] Basic keypad: digits, + − × ÷, %, ±, decimal, C/AC, backspace, live preview
-- [ ] Scientific keypad (landscape + toggle): trig + inverse, hyperbolic, log, ln, powers, roots, n!, 1/x, |x|, π, e, EXP, parentheses
-- [ ] DEG/RAD, memory keys (MC, MR, M+, M−)
-- [ ] History (reuse, swipe delete, clear all), copy/paste, haptics
-- [ ] Number format: Indian (1,00,000) / international (100,000)
-- [ ] Theme: light / dark / system
-- [ ] Hidden vault entry hook (long-press "−" and PIN + "−") stubbed but inactive; vault key read from a setting so it can be changed later
-- [ ] Unit tests ≥ 95% coverage on parser & math engine; widget tests for keypad
+- [x] Expression parser (tokenizer → shunting-yard / Pratt parser), no `eval`
+- [x] Arbitrary-precision decimal engine (0.1 + 0.2 = 0.3)
+- [x] Basic keypad: digits, + − × ÷, %, ±, decimal, C/AC, backspace, live preview
+- [x] Scientific keypad (landscape + toggle): trig + inverse, hyperbolic, log, ln, powers, roots, n!, 1/x, |x|, π, e, EXP, parentheses
+- [x] DEG/RAD, memory keys (MC, MR, M+, M−)
+- [x] History (reuse, swipe delete, clear all), copy/paste, haptics
+- [x] Number format: Indian (1,00,000) / international (100,000)
+- [x] Theme: light / dark / system
+- [x] Hidden vault entry hook (long-press "−" and PIN + "−") stubbed but inactive; vault key read from a setting so it can be changed later
+- [x] Unit tests ≥ 95% coverage on parser & math engine; widget tests for keypad
 
 **Done when:** all calculator tests pass and no permission prompt or login appears anywhere.
 
