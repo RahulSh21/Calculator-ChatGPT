@@ -27,6 +27,12 @@ Use the function button to show the scientific keypad in portrait, or rotate to 
 
 The engine keeps decimal arithmetic, integer powers, and division exact using BigInt fractions. The display rounds repeating fractions, and trigonometric, logarithmic, and other non-rational calculations use floating-point approximation. Percent is a postfix operator that divides the preceding value by 100.
 
+## Use the converter
+
+Open Converter from the calculator toolbar. Pick a category and two units, then enter an amount. Swap reverses the unit pair. Use the star to save the current pair for quick access.
+
+Physical unit conversions work offline. Currency uses [Frankfurter reference rates](https://frankfurter.dev/), displays the rate date, and reuses a previously fetched rate for that pair when the network is unavailable.
+
 ## Verify and build
 
 ```sh

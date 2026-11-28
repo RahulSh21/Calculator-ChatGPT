@@ -124,7 +124,7 @@ android/  ios/            # native code: autofill service, credential provider,
 supabase/
   migrations/  functions/  policies/
 docs/
-  ARCHITECTURE.md  MILESTONES.md  PROMPT.md
+  ARCHITECTURE.md  MILESTONES.md
 test/  integration_test/
 ```
 
