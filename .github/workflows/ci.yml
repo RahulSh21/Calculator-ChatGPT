@@ -43,6 +43,18 @@ jobs:
         run: flutter analyze --fatal-infos
       - name: Test
         run: flutter test --coverage
+      - name: Calculator engine coverage
+        run: |
+          awk '
+            /^SF:/ { domain = ($0 ~ /calculator\/domain\/(calculator_engine|exact_number)\.dart$/) }
+            domain && /^LF:/ { found += substr($0, 4) }
+            domain && /^LH:/ { hit += substr($0, 4) }
+            END {
+              if (!found) exit 1
+              printf "Parser and arithmetic line coverage: %.2f%% (%d/%d)\n", 100 * hit / found, hit, found
+              if (100 * hit < 95 * found) exit 1
+            }
+          ' coverage/lcov.info
       - uses: actions/upload-artifact@v4
         with:
           name: coverage
