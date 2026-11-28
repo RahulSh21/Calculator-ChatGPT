@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:calculator/app/calculator_navigation.dart';
 import 'package:calculator/features/calculator/data/calculator_preferences.dart';
 import 'package:calculator/features/calculator/domain/number_format.dart';
 import 'package:calculator/features/calculator/presentation/calculator_controller.dart';
@@ -13,17 +14,29 @@ import 'package:material_ui/material_ui.dart';
 typedef UnitPair = ({String category, String from, String to});
 
 class ConverterPage extends ConsumerWidget {
-  const new({super.key});
+  const new({this.amount, this.from, this.to, super.key});
+
+  final String? amount;
+  final String? from;
+  final String? to;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context)!;
     return Scaffold(
+      bottomNavigationBar: const CalculatorNavigation(
+        CalculatorSection.converter,
+      ),
       appBar: AppBar(title: Text(l10n.converter)),
       body: ref
           .watch(unitCatalogProvider)
           .when(
-            data: (catalog) => _ConverterForm(catalog: catalog),
+            data: (catalog) => _ConverterForm(
+              catalog: catalog,
+              amount: amount,
+              from: from,
+              to: to,
+            ),
             loading: () => const Center(child: CircularProgressIndicator()),
             error: (error, stack) => Center(child: Text(l10n.unitsUnavailable)),
           ),
@@ -32,9 +45,12 @@ class ConverterPage extends ConsumerWidget {
 }
 
 class _ConverterForm extends ConsumerStatefulWidget {
-  const new({required this.catalog});
+  const new({required this.catalog, this.amount, this.from, this.to});
 
   final UnitCatalog catalog;
+  final String? amount;
+  final String? from;
+  final String? to;
 
   @override
   ConsumerState<_ConverterForm> createState() => _ConverterFormState();
@@ -44,7 +60,7 @@ class _ConverterFormState extends ConsumerState<_ConverterForm> {
   static const _currency = 'currency';
   static const _storageKey = 'converter.favourites';
 
-  final _amount = TextEditingController(text: '1');
+  late final _amount = TextEditingController(text: widget.amount ?? '1');
   late UnitPair _selection;
   late final List<UnitPair> _favourites;
 
@@ -52,6 +68,20 @@ class _ConverterFormState extends ConsumerState<_ConverterForm> {
   void initState() {
     super.initState();
     _selection = _defaultPair(widget.catalog.categories.first.id);
+    final from = widget.from;
+    final to = widget.to;
+    if (from != null && to != null) {
+      for (final id in [
+        ...widget.catalog.categories.map((c) => c.id),
+        _currency,
+      ]) {
+        final options = _options(id);
+        if (options.contains(from) && options.contains(to)) {
+          _selection = (category: id, from: from, to: to);
+          break;
+        }
+      }
+    }
     final saved =
         ref.read(calculatorPreferencesProvider)?.getStringList(_storageKey) ??
         [];

@@ -16,6 +16,8 @@
 		97C146FC1CF9000F007C117D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FA1CF9000F007C117D /* Main.storyboard */; };
 		97C146FE1CF9000F007C117D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FD1CF9000F007C117D /* Assets.xcassets */; };
 		97C147011CF9000F007C117D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FF1CF9000F007C117D /* LaunchScreen.storyboard */; };
+		A30000000000000000000005 /* CalculatorWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A30000000000000000000004 /* CalculatorWidget.swift */; };
+		A3000000000000000000000A /* CalculatorWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = A30000000000000000000003 /* CalculatorWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -25,6 +27,13 @@
 			proxyType = 1;
 			remoteGlobalIDString = 97C146ED1CF9000F007C117D;
 			remoteInfo = Runner;
+		};
+		A3000000000000000000000B /* CalculatorWidget target proxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 97C146E61CF9000F007C117D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A30000000000000000000001;
+			remoteInfo = CalculatorWidget;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -37,6 +46,15 @@
 			files = (
 			);
 			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A30000000000000000000009 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (A3000000000000000000000A /* CalculatorWidget.appex in Embed App Extensions */, );
+			name = "Embed App Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXCopyFilesBuildPhase section */
@@ -68,6 +86,9 @@
 		2557F273F70362BD0D99A30E /* Release-dev.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Release-dev.xcconfig"; path = "Flutter/Release-dev.xcconfig"; sourceTree = "<group>"; };
 		DCFB5E8B952A5BF269FDAA16 /* Release-staging.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Release-staging.xcconfig"; path = "Flutter/Release-staging.xcconfig"; sourceTree = "<group>"; };
 		E8096B237C84A85889F44ADF /* Release-prod.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Release-prod.xcconfig"; path = "Flutter/Release-prod.xcconfig"; sourceTree = "<group>"; };
+		A30000000000000000000004 /* CalculatorWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorWidget.swift; sourceTree = "<group>"; };
+		A30000000000000000000006 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A30000000000000000000003 /* CalculatorWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = CalculatorWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -116,6 +137,7 @@
 			children = (
 				9740EEB11CF90186004384FC /* Flutter */,
 				97C146F01CF9000F007C117D /* Runner */,
+				A30000000000000000000007 /* CalculatorWidget */,
 				97C146EF1CF9000F007C117D /* Products */,
 				331C8082294A63A400263BE5 /* RunnerTests */,
 			);
@@ -125,6 +147,7 @@
 			isa = PBXGroup;
 			children = (
 				97C146EE1CF9000F007C117D /* Runner.app */,
+				A30000000000000000000003 /* CalculatorWidget.appex */,
 				331C8081294A63A400263BE5 /* RunnerTests.xctest */,
 			);
 			name = Products;
@@ -144,6 +167,15 @@
 				74858FAD1ED2DC5600515810 /* Runner-Bridging-Header.h */,
 			);
 			path = Runner;
+			sourceTree = "<group>";
+		};
+		A30000000000000000000007 /* CalculatorWidget */ = {
+			isa = PBXGroup;
+			children = (
+				A30000000000000000000004 /* CalculatorWidget.swift */,
+				A30000000000000000000006 /* Info.plist */,
+			);
+			path = CalculatorWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -176,10 +208,13 @@
 				97C146EC1CF9000F007C117D /* Resources */,
 				9705A1C41CF9048500538489 /* Embed Frameworks */,
 				3B06AD1E1E4923F5004D2608 /* Thin Binary */,
+				A30000000000000000000009 /* Embed App Extensions */,
+				A3000000000000000000000D /* Install ML Kit model */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				A3000000000000000000000C /* CalculatorWidget dependency */,
 			);
 			name = Runner;
 			packageProductDependencies = (
@@ -188,6 +223,17 @@
 			productName = Runner;
 			productReference = 97C146EE1CF9000F007C117D /* Runner.app */;
 			productType = "com.apple.product-type.application";
+		};
+		A30000000000000000000001 /* CalculatorWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A30000000000000000000002 /* CalculatorWidget configurations */;
+			buildPhases = (A30000000000000000000008 /* Sources */, );
+			buildRules = ();
+			dependencies = ();
+			name = CalculatorWidget;
+			productName = CalculatorWidget;
+			productReference = A30000000000000000000003 /* CalculatorWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -227,6 +273,7 @@
 			targets = (
 				97C146ED1CF9000F007C117D /* Runner */,
 				331C8080294A63A400263BE5 /* RunnerTests */,
+				A30000000000000000000001 /* CalculatorWidget */,
 			);
 		};
 /* End PBXProject section */
@@ -284,6 +331,17 @@
 			shellPath = /bin/sh;
 			shellScript = "/bin/sh \"$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh\" build";
 		};
+		A3000000000000000000000D /* Install ML Kit model */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			inputPaths = ("$(SRCROOT)/scripts/install_ocr_bundle.sh", );
+			name = "Install ML Kit model";
+			outputPaths = ("$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/LatinOCRResources.bundle", );
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "/bin/sh \"$SRCROOT/scripts/install_ocr_bundle.sh\" \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH\"";
+		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -305,6 +363,12 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A30000000000000000000008 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (A30000000000000000000005 /* CalculatorWidget.swift in Sources */, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -312,6 +376,11 @@
 			isa = PBXTargetDependency;
 			target = 97C146ED1CF9000F007C117D /* Runner */;
 			targetProxy = 331C8085294A63A400263BE5 /* PBXContainerItemProxy */;
+		};
+		A3000000000000000000000C /* CalculatorWidget dependency */ = {
+			isa = PBXTargetDependency;
+			target = A30000000000000000000001 /* CalculatorWidget */;
+			targetProxy = A3000000000000000000000B /* CalculatorWidget target proxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -508,6 +577,7 @@
 					"@executable_path/Frameworks",
 				);
 				APP_DISPLAY_NAME = "Calculator";
+				OTHER_LDFLAGS = ("$(inherited)", "-ObjC", "-all_load");
 				FLUTTER_FLAVOR = dev;
 				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator.dev";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -531,6 +601,7 @@
 					"@executable_path/Frameworks",
 				);
 				APP_DISPLAY_NAME = "Calculator";
+				OTHER_LDFLAGS = ("$(inherited)", "-ObjC", "-all_load");
 				FLUTTER_FLAVOR = staging;
 				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator.staging";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -554,6 +625,7 @@
 					"@executable_path/Frameworks",
 				);
 				APP_DISPLAY_NAME = "Calculator";
+				OTHER_LDFLAGS = ("$(inherited)", "-ObjC", "-all_load");
 				FLUTTER_FLAVOR = prod;
 				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1057,6 +1129,7 @@
 					"@executable_path/Frameworks",
 				);
 				APP_DISPLAY_NAME = "Calculator";
+				OTHER_LDFLAGS = ("$(inherited)", "-ObjC", "-all_load");
 				FLUTTER_FLAVOR = dev;
 				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator.dev";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1081,6 +1154,7 @@
 					"@executable_path/Frameworks",
 				);
 				APP_DISPLAY_NAME = "Calculator";
+				OTHER_LDFLAGS = ("$(inherited)", "-ObjC", "-all_load");
 				FLUTTER_FLAVOR = staging;
 				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator.staging";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1105,6 +1179,7 @@
 					"@executable_path/Frameworks",
 				);
 				APP_DISPLAY_NAME = "Calculator";
+				OTHER_LDFLAGS = ("$(inherited)", "-ObjC", "-all_load");
 				FLUTTER_FLAVOR = prod;
 				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1129,6 +1204,7 @@
 					"@executable_path/Frameworks",
 				);
 				APP_DISPLAY_NAME = "Calculator";
+				OTHER_LDFLAGS = ("$(inherited)", "-ObjC", "-all_load");
 				FLUTTER_FLAVOR = dev;
 				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator.dev";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1152,6 +1228,7 @@
 					"@executable_path/Frameworks",
 				);
 				APP_DISPLAY_NAME = "Calculator";
+				OTHER_LDFLAGS = ("$(inherited)", "-ObjC", "-all_load");
 				FLUTTER_FLAVOR = staging;
 				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator.staging";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1175,6 +1252,7 @@
 					"@executable_path/Frameworks",
 				);
 				APP_DISPLAY_NAME = "Calculator";
+				OTHER_LDFLAGS = ("$(inherited)", "-ObjC", "-all_load");
 				FLUTTER_FLAVOR = prod;
 				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1183,6 +1261,159 @@
 				VERSIONING_SYSTEM = "apple-generic";
 			};
 			name = Release-prod;
+		};
+		A30000000000000000000020 /* Debug-dev */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DE6D6F9A304FB68EEAF580AB /* Debug-dev.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CalculatorWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator.dev.calculatorwidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Debug-dev";
+		};
+		A30000000000000000000021 /* Debug-staging */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BA6FDC7504FF635FCA2E0F1A /* Debug-staging.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CalculatorWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator.staging.calculatorwidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Debug-staging";
+		};
+		A30000000000000000000022 /* Debug-prod */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2942AD0D64EBA8F11A055A52 /* Debug-prod.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CalculatorWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator.calculatorwidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Debug-prod";
+		};
+		A30000000000000000000023 /* Profile-dev */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 14174837BD46B35B969BC193 /* Profile-dev.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CalculatorWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator.dev.calculatorwidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Profile-dev";
+		};
+		A30000000000000000000024 /* Profile-staging */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 30A3F9D42D5A58649779E531 /* Profile-staging.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CalculatorWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator.staging.calculatorwidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Profile-staging";
+		};
+		A30000000000000000000025 /* Profile-prod */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3337B277BD2C2D5467BA095C /* Profile-prod.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CalculatorWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator.calculatorwidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Profile-prod";
+		};
+		A30000000000000000000026 /* Release-dev */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2557F273F70362BD0D99A30E /* Release-dev.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CalculatorWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator.dev.calculatorwidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Release-dev";
+		};
+		A30000000000000000000027 /* Release-staging */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DCFB5E8B952A5BF269FDAA16 /* Release-staging.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CalculatorWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator.staging.calculatorwidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Release-staging";
+		};
+		A30000000000000000000028 /* Release-prod */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E8096B237C84A85889F44ADF /* Release-prod.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CalculatorWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.rahulsh21.calculator.calculatorwidget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = "Release-prod";
 		};
 /* End XCBuildConfiguration section */
 
@@ -1234,6 +1465,22 @@
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release-prod;
+		};
+		A30000000000000000000002 /* CalculatorWidget configurations */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A30000000000000000000020 /* Debug-dev */,
+				A30000000000000000000021 /* Debug-staging */,
+				A30000000000000000000022 /* Debug-prod */,
+				A30000000000000000000023 /* Profile-dev */,
+				A30000000000000000000024 /* Profile-staging */,
+				A30000000000000000000025 /* Profile-prod */,
+				A30000000000000000000026 /* Release-dev */,
+				A30000000000000000000027 /* Release-staging */,
+				A30000000000000000000028 /* Release-prod */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release-prod";
 		};
 /* End XCConfigurationList section */
 

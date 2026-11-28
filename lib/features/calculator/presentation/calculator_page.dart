@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:calculator/app/calculator_navigation.dart';
 import 'package:calculator/features/calculator/domain/calculator_engine.dart';
 import 'package:calculator/features/calculator/domain/number_format.dart';
 import 'package:calculator/features/calculator/presentation/calculator_controller.dart';
@@ -7,7 +8,6 @@ import 'package:calculator/features/calculator/presentation/calculator_panels.da
 import 'package:calculator/l10n/gen/app_localizations.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 class CalculatorPage extends ConsumerWidget {
@@ -24,15 +24,13 @@ class CalculatorPage extends ConsumerWidget {
     final scheme = Theme.of(context).colorScheme;
 
     return Scaffold(
+      bottomNavigationBar: const CalculatorNavigation(
+        CalculatorSection.calculator,
+      ),
       backgroundColor: scheme.surface,
       appBar: AppBar(
         title: Text(l10n.calculatorTitle),
         actions: [
-          IconButton(
-            onPressed: () => unawaited(context.push<void>('/converter')),
-            tooltip: l10n.converter,
-            icon: const Icon(Icons.swap_horiz),
-          ),
           if (!landscape)
             IconButton(
               onPressed: controller.toggleScientific,

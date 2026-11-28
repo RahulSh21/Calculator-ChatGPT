@@ -9,7 +9,7 @@ import 'package:calculator/features/converter/domain/unit_catalog.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart'
-    show SelectableText, TextField, ValueKey;
+    show NavigationDestination, SelectableText, TextField, ValueKey;
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -234,7 +234,7 @@ void main() {
       ),
     );
     await tester.pumpAndSettle();
-    await tester.tap(find.byTooltip('Converter'));
+    await tester.tap(find.widgetWithText(NavigationDestination, 'Converter'));
     await tester.pumpAndSettle();
 
     String displayed() => tester
@@ -255,10 +255,11 @@ void main() {
     expect(find.text('km → m'), findsOneWidget);
     expect(prefs.getStringList('converter.favourites'), ['length|km|m']);
 
-    await tester.tap(find.byTooltip('Back'));
+    await tester.tap(find.widgetWithText(NavigationDestination, 'Calc'));
     await tester.pumpAndSettle();
-    await tester.tap(find.byTooltip('Converter'));
+    await tester.tap(find.widgetWithText(NavigationDestination, 'Converter'));
     await tester.pumpAndSettle();
+    await tester.ensureVisible(find.text('km → m'));
     await tester.tap(find.text('km → m'));
     await tester.pumpAndSettle();
     expect(displayed(), '1,000');
