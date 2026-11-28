@@ -4,7 +4,7 @@ Flutter app for Android 8.0+ and iOS 15+. The offline calculator includes basic 
 
 ## Run locally
 
-Install Flutter 3.50.1, Java 17 and the Android SDK. Use a full Xcode installation for iOS builds.
+Install Flutter 3.50.1, JDK 21 and the Android SDK. Use a full Xcode installation for iOS builds.
 
 ```sh
 flutter pub get
@@ -29,9 +29,19 @@ The engine keeps decimal arithmetic, integer powers, and division exact using Bi
 
 ## Use the converter
 
-Open Converter from the calculator toolbar. Pick a category and two units, then enter an amount. Swap reverses the unit pair. Use the star to save the current pair for quick access.
+Open the Converter tab. Pick a category and two units, then enter an amount. Swap reverses the unit pair. Use the star to save the current pair for quick access.
 
 Physical unit conversions work offline. Currency uses [Frankfurter reference rates](https://frankfurter.dev/), displays the rate date, and reuses a previously fetched rate for that pair when the network is unavailable.
+
+## Use the tools
+
+The Tools tab includes financial and date calculators, programmer mode, and graphs for up to three functions of `x`. Graphs use radians. Pinch to zoom, drag to pan, and tap to trace a value.
+
+Loan estimates use a fixed nominal annual rate and monthly instalments. FD and RD assume quarterly compounding. SIP and RD deposits are modelled at the beginning of each month. These estimates exclude taxes and fees.
+
+Camera Math uses on-device text recognition. You can edit the recognised expression before confirming. Voice Input uses an installed on-device speech recogniser with English, Hindi, or Hinglish grammar. Typing is available on devices without compatible offline recognition. Android requires Android 12 or later for on-device speech.
+
+The Calculator home-screen widget opens the app. On iOS, the build fetches and verifies the pinned ML Kit model bundle.
 
 ## Verify and build
 

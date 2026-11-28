@@ -11,16 +11,17 @@ class CalculatorEngine {
   ExactNumber evaluate(
     String expression, {
     AngleUnit angle = AngleUnit.degrees,
+    ExactNumber? variable,
   }) {
     if (expression.length > 512) {
       throw const FormatException('Expression too long');
     }
-    return _Parser(expression, angle).parse();
+    return _Parser(expression, angle, variable).parse();
   }
 }
 
 class _Parser {
-  new(String source, this.angle)
+  new(String source, this.angle, this.variable)
     : source = source
           .replaceAll('−', '-')
           .replaceAll('×', '*')
@@ -43,6 +44,7 @@ class _Parser {
 
   final String source;
   final AngleUnit angle;
+  final ExactNumber? variable;
   int position = 0;
 
   static final _whitespace = RegExp(r'\s+');
@@ -108,6 +110,7 @@ class _Parser {
     final name = identifier.group(0)!;
     if (name == 'π' || name == 'pi') return approximate(math.pi);
     if (name == 'e') return approximate(math.e);
+    if (name == 'x' && variable != null) return variable!;
     if (current != '(') {
       throw const FormatException('Expected an opening parenthesis');
     }

@@ -74,7 +74,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: "17"
+          java-version: "21"
           cache: gradle
       - uses: subosito/flutter-action@v2
         with:
@@ -121,3 +121,8 @@ jobs:
           NAME=$(/usr/libexec/PlistBuddy -c "Print :CFBundleDisplayName" build/ios/iphoneos/Runner.app/Info.plist)
           echo "Display name: $NAME"
           test "$NAME" = "Calculator"
+      - name: Check bundled widget and OCR model
+        run: |
+          APP=build/ios/iphoneos/Runner.app
+          test -d "$APP/PlugIns/CalculatorWidget.appex"
+          test -d "$APP/LatinOCRResources.bundle"

@@ -66,18 +66,18 @@ Branch protection and Supabase project provisioning are pending. Native flavor t
 
 ---
 
-## M3 — Calculator extras (Tools tab) ⬜
+## M3 — Calculator extras (Tools tab) 🟨
 **Branch:** `feat/m3-tools` · **Tag:** `v0.1.0` → **Release v0.1 Calculator alpha**
 
-- [ ] Financial: EMI/loan + amortization table, GST inclusive/exclusive, discount, tip & bill split, SIP, FD, RD, simple & compound interest
-- [ ] Everyday: age, date difference / add-subtract days, BMI, percentage change
-- [ ] Programmer mode: BIN/OCT/DEC/HEX + bitwise AND, OR, XOR, NOT, shifts
-- [ ] Graphing: up to 3 functions, pinch-zoom, pan, trace
-- [ ] Camera math: on-device ML Kit text recognition → confirm expression → solve
-- [ ] Voice input: on-device speech recognition; English, Hindi, Hinglish grammars (numbers, operators, units, "% of", conversions)
-- [ ] Home-screen widget (Android App Widget + iOS WidgetKit)
-- [ ] Mic / camera permission asked **only when the user taps the mic / camera button** (calculator features, not vault)
-- [ ] Golden tests for financial formulas against known bank calculators
+- [x] Financial: EMI/loan + amortization table, GST inclusive/exclusive, discount, tip & bill split, SIP, FD, RD, simple & compound interest
+- [x] Everyday: age, date difference / add-subtract days, BMI, percentage change
+- [x] Programmer mode: BIN/OCT/DEC/HEX + bitwise AND, OR, XOR, NOT, shifts
+- [x] Graphing: up to 3 functions, pinch-zoom, pan, trace
+- [x] Camera math: on-device ML Kit text recognition → confirm expression → solve
+- [x] Voice input: on-device speech recognition; English, Hindi, Hinglish grammars (numbers, operators, units, "% of", conversions)
+- [x] Home-screen widget (Android App Widget + iOS WidgetKit)
+- [x] Mic / camera permission asked **only when the user taps the mic / camera button** (calculator features, not vault)
+- [x] Golden tests for financial formulas against known bank calculators
 
 **Done when:** internal testers use it as a daily calculator for one week with no crash.
 
