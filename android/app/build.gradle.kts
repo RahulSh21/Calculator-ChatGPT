@@ -34,17 +34,13 @@ android {
         create("dev") {
             dimension = "env"
             applicationIdSuffix = ".dev"
-            resValue("string", "app_name", "Calculator")
         }
         create("staging") {
             dimension = "env"
             applicationIdSuffix = ".staging"
-            resValue("string", "app_name", "Calculator")
         }
         create("prod") {
             dimension = "env"
-            // Home-screen name must be exactly "Calculator".
-            resValue("string", "app_name", "Calculator")
         }
     }
 
