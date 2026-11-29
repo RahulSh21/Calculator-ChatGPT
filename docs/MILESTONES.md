@@ -83,7 +83,7 @@ Branch protection and Supabase project provisioning are pending. Native flavor t
 
 ---
 
-## M4 — Accounts & key management (security core) ⬜
+## M4 — Accounts & key management (security core) 🟨
 **Branch:** `feat/m4-accounts-keys` · **Tag:** `v0.2.0`
 
 - [ ] Supabase project (Mumbai region), Auth: email + password, email OTP, Google, Sign in with Apple
